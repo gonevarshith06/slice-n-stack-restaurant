@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/9c137afea9.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="sectionhome">
+        <nav class="navbar navbar-expand-lg  navbar-dark bg-dark d-flex justify-content-between">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763734663/IMG-20251121-WA0011_mdbcq9.jpg" class="logo" /> </a>
+                <h3 class="HEADING">Slice n' Stack</h3>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav ml-auto"><a class="nav-link active" id="navitem1" onclick="display('sectionwcu')" href="#">Why Choose Us?<span class="sr-only">(current)</span></a>
+                        <a class="nav-link active" href="#" id="navitem2" onclick="display('sectiondap')"> Delivery & Payment</a>
+                        <a class="nav-link active" href="#" id="navitem3" onclick="display('sectionfu')">Follow Us</a>
+                        <a class="nav-link active" href="#" id="navitem4" onclick="display('sectionrating')">Rating</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="banner-section-bg-container d-flex justify-content-center flex-column">
+            <div class="text-center">
+                <h1 class="banner-heading mb-3">Craving Something Amazing?</h1>
+                <p class="text-white mb-4">Fresh ingredients, original recipes, delivered hot.</p>
+                <button class="custom-button" onclick="display('sectionmenu')">View Menu</button>
+                <button class="custom-outline-button" onclick="display('sectionmostly')">Combo Offers</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionwcu">
+        <div class="wcu-section pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-12 col-md-12 ">
+                        <h1 class="wcu-section-heading">Why Choose Us?</h1>
+                        <p class="wcu-section-description">
+                            We use both original recipes and classic versions of famous food
+                            items.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="wcu-card p-3 mb-3">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/food-serve.png" class="wcu-card-image" />
+                            <h1 class="wcu-card-title mt-3">Food Service</h1>
+                            <p class="wcu-card-description">
+                                Experience fine dining at the comfort of your home. All our orders are carefully packed and arranged to give you the nothing less than perfect.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="wcu-card p-4 mb-3">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/food-serve.png" class="wcu-card-image" />
+                            <h1 class="wcu-card-title mt-3">Premium Service</h1>
+                            <p class="wcu-card-description">Experience fine dining at home. Packed with care to ensure it looks as good as it tastes.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="wcu-card p-4 mb-3">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/fruits-img.png" class="wcu-card-image" />
+                            <h1 class="wcu-card-title mt-3">Farm Fresh</h1>
+                            <p class="wcu-card-description">Vegetables picked directly from partner farms. From the tree to your plate in 24 hours.</p>
+                        </div>
+
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="wcu-card p-3 mb-3">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/fruits-img.png" class="wcu-card-image" />
+                            <h1 class="wcu-card-title mt-3">Fresh Food</h1>
+                            <p class="wcu-card-description">
+                                The Fresh Food group provides fresh-cut fruits and vegetables
+                                directly picked from our partner farms and farm houses so that
+                                you always get them tree to plate.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="wcu-card p-3 mb-3">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/offers-img.png" class="wcu-card-image" />
+                            <h1 class="wcu-card-title mt-3">Best Offers</h1>
+                            <p class="wcu-card-description">
+                                Food Coupons & Offers upto
+                                <span class="offers">50% OFF</span>
+                                and Exclusive Promo Codes on All Online Food Orders.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div><button class="buttonback" onclick="display('sectionhome')">Go To Home</button></div>
+        </div>
+    </div>
+
+    <div id="sectionmenu">
+        <div class="explore-menu-section pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h1 class="menu-section-heading">Explore Menu</h1>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+                        <div class="shadow menu-item-card p-3 mb-3">
+                            <img src="https://res.cloudinary.com/dec0mnklg/image/upload/v1763736176/IMG-20251121-WA0005_edchl4.jpg  " class="menu-item-image w-100" />
+                            <h1 class="menu-card-title">Non-Veg Starters</h1>
+                            <a href="#" class="menu-item-link" onclick="display('sectionnvs')">
+                                View All
+                                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right-short" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+                        <div class="shadow menu-item-card p-3 mb-3">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-veg-starters-img.png" class="menu-item-image w-100" />
+                            <h1 class="menu-card-title">Veg Starters</h1>
+                            <a href="#" class="menu-item-link" onclick="display('sectionvs')">
+                                View All
+                                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+                        <div class="shadow menu-item-card p-3 mb-3">
+                            <img src=" https://7cheesepizza.com/assets/images/7cheese-pizza/non-veg-burger.webp " class="menu-item-image w-100" />
+                            <h1 class="menu-card-title">Burgers</h1>
+                            <a href="#" class="menu-item-link" onclick="display('sectionburger')">
+                                View All
+                                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+                        <div class="shadow menu-item-card p-3 mb-3">
+                            <img src="https://product-assets.faasos.io/production/product/image_1634391627130_Two_Classic_Non-Veg_Medium_Pizza_Combo.jpg" class="menu-item-image w-100" />
+                            <h1 class="menu-card-title">Pizza</h1>
+                            <a href="#" class="menu-item-link" onclick="display('sectionpizza')">
+                                View All
+                                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+                        <div class="menu-item-card shadow p-3 mb-3">
+                            <img src=" https://res.cloudinary.com/dp5otmijk/image/upload/v1763784970/soup_cqwnni.jpg" class="menu-item-image w-100" />
+                            <h1 class="menu-card-title">Soups</h1>
+                            <a href="#" class="menu-item-link" onclick="display('sectionsoups')">
+                                View All
+                                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+                        <div class="menu-item-card shadow p-3 mb-3">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763908361/coca_auvvxx.jpg" class="menu-item-image w-100" />
+                            <h1 class="menu-card-title"> Soft Drinks</h1>
+                            <a href="#" class="menu-item-link" onclick="display('sectionsoftdrinks')">
+                                View All
+                                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+                        <div class="menu-item-card shadow p-3 mb-3">
+                            <img class="menu-item-image w-100" src="https://static.vecteezy.com/system/resources/previews/030/674/039/non_2x/product-shots-of-milkshake-high-quality-4k-ultra-free-photo.jpg " />
+                            <h1 class="menu-card-title">Shakes</h1>
+                            <a href="#" class="menu-item-link" onclick="display('sectionshakes')">
+                                View All
+                                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-12 col-md-6 col-lg-3 col-xl-3">
+                        <div class="menu-item-card shadow p-3 mb-3">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-coffee-bourbon-img.png" class="menu-item-image w-100" />
+                            <h1 class="menu-card-title">Desserts</h1>
+                            <a href="#" class="menu-item-link" onclick="display('sectiondesserts')">
+                                View All
+                                <svg width="16px" height="16px" viewBox="0 0 16 16" class="bi bi-arrow-right" fill="#d0b200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div><button class="buttonback" onclick="display('sectionhome')">Go To Home</button></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="sectiondap">
+        <div class="delivery-and-payment-section pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-5 order-1 order-md-2">
+                        <div class="text-center">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/delivery-payment-section-img.png" class="delivery-and-payment-section-img" />
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-7 order-2 order-md-1">
+                        <h1 class="delivery-and-payment-section-heading">
+                            Delivery and Payment
+                        </h1>
+                        <p class="delivery-and-payment-section-description">
+                            Enjoy hassle-free payment with the plenitude of payment options
+                            available for you. Get live tracking and locate your food on a
+                            live map. It's quite a sight to see your food arrive to your door.
+                            Plus, you get a 5% discount on every order every time you pay
+                            online.
+                        </p>
+                        <div class="mb-4">
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <span>Contactless Delivery Available</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-temperature-low feature-icon"></i>
+                                <span>Daily Temperature Checks for Riders</span>
+                            </div>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fas fa-stopwatch feature-icon"></i>
+                                <span>On Time or Money Back</span>
+                            </div>
+                        </div>
+                        <button class="custom-button1">Choose Method Of Payment</button>
+                        <div class="mt-3">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/visa-card-img.png" class="payment-card-img" />
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/master-card-img.png" class="payment-card-img" />
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/paypal-card-img.png" class="payment-card-img" />
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/american-express-img.png" class="payment-card-img" />
+                        </div>
+                        <div><button class="buttonback" onclick="display('sectionhome')">Go To Home</button></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionpizza">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://5.imimg.com/data5/SELLER/Default/2023/5/311281091/JK/TY/OO/189732643/veg-margherita-pizza.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Margherita Pizza</p>
+                            <p class="food-desc">Classic tomato sauce topped with mozzarella cheese and basil.</p>
+                            <p class="price-tag">₹199</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Pepperoni Pizza</p>
+                            <p class="food-desc">Loaded with spicy pepperoni slices and melted cheese.</p>
+                            <p class="price-tag">₹349</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/f9701b4e9e6aae4febe5e52c9f5e36f9" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Farmhouse Veg Pizza</p>
+                            <p class="food-desc">Delightful mix of onion, capsicum, tomato, and grilled mushroom.</p>
+                            <p class="price-tag">₹289</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://ikneadtoeat.com/wp-content/uploads/2020/02/Tandoori-Chicken-Pizza-2.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Chicken Tandoori Pizza</p>
+                            <p class="food-desc">Spicy tandoori chicken chunks with onions and paprika.</p>
+                            <p class="price-tag">₹329</p>
+                            <button class="aa btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/01fd24d543c33740cd6fae2a69db384c" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Cheese Burst Pizza</p>
+                            <p class="food-desc">Double layer of liquid cheese for the ultimate cheesy treat.</p>
+                            <p class="price-tag">₹399</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://www.acouplecooks.com/wp-content/uploads/2019/06/Mushroom-Pizza-with-Herbs-011.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Mushroom & Spinach</p>
+                            <p class="food-desc">Sautéed mushrooms and fresh spinach with garlic herbs.</p>
+                            <p class="price-tag">₹269</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionmenu')">Back To Menu</button></div>
+    </div>
+    <div id="sectionvs">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763911182/starter_rt9vvx.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Paneer Tikka</p>
+                            <p class="food-desc">Marinated cottage cheese cubes grilled in a tandoor.</p>
+                            <p class="price-tag">₹220</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://www.shutterstock.com/image-photo/indian-style-cabbage-manchurian-recipe-600nw-1978801592.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Veg Manchurian (Dry)</p>
+                            <p class="food-desc">Fried veggie balls tossed in spicy Chinese sauce.</p>
+                            <p class="price-tag">₹160</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://assets.zeezest.com/blogs/PROD_ZZ%20SEO%20Image%20Resizing%2016%20-%202024-04-18T212721_1713455904296.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Crispy Corn</p>
+                            <p class="food-desc">Sweet corn kernels fried golden and seasoned with pepper.</p>
+                            <p class="price-tag">₹140</p>
+                            <button class="aa btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/05/gobi-65-fry.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Cauliflower Fry</p>
+                            <p class="food-desc">Crunchy cauliflower florets marinated in spicy masala.</p>
+                            <p class="price-tag">₹130</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763911205/roll_blvmo6.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Spring Rolls</p>
+                            <p class="food-desc">Crispy pastry sheets filled with spiced shredded vegetables.</p>
+                            <p class="price-tag">₹150</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763911228/veg_ukjcf8.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Chilli Paneer (Dry)</p>
+                            <p class="food-desc">Cottage cheese cubes tossed in spicy chilli soy sauce.</p>
+                            <p class="price-tag">₹210</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionmenu')">Back To Menu</button></div>
+    </div>
+    <div id="sectionburger">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://leitesculinaria.com/wp-content/uploads/2020/02/classic-cheeseburger-1200.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Classic Cheeseburger</p>
+                            <p class="food-desc">Juicy grilled patty topped with a slice of melted cheddar.</p>
+                            <p class="price-tag">₹189</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://www.philsfinest.com/cdn/shop/articles/2_74710b0b-996b-4a12-b907-06bdb2ff2bf5.png?v=1659460495" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Smash Burger</p>
+                            <p class="food-desc">Crispy smashed patty with caramelized onions and sauce.</p>
+                            <p class="price-tag">₹209</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://vanillaandbean.com/wp-content/uploads/2025/07/BlackBeanVeggieBurger-2.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Veggie Burger</p>
+                            <p class="food-desc">A healthy mix of beans and fresh vegetables in a bun.</p>
+                            <p class="price-tag">₹139</p>
+                            <button class="aa btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">BBQ Bacon Burger</p>
+                            <p class="food-desc">Smoky BBQ sauce with crispy bacon and American cheese.</p>
+                            <p class="price-tag">₹249</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://dizzybusyandhungry.com/wp-content/uploads/2023/05/mushroom-swiss-burger-feature.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Mushroom Swiss Burger</p>
+                            <p class="food-desc">Topped with savory sautéed mushrooms and Swiss cheese.</p>
+                            <p class="price-tag">₹199</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763908409/burger_iyaqjg.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Chicken Crispy Burger</p>
+                            <p class="food-desc">Fried chicken fillet with crunchy lettuce and mayo.</p>
+                            <p class="price-tag">₹179</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionmenu')">Back To Menu</button></div>
+    </div>
+    <div id="sectionnvs">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://t3.ftcdn.net/jpg/15/67/26/94/360_F_1567269420_zaaytsCaL9b5v8vjJm9Dtj6WM8Itf7KB.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Chicken Tandoori</p>
+                            <p class="food-desc">Roasted chicken marinated in yogurt and traditional spices.</p>
+                            <p class="price-tag">₹280</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://st4.depositphotos.com/19960896/23603/i/450/depositphotos_236039386-stock-photo-szechuan-chicken-which-popular-indo.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Chicken Lollipop</p>
+                            <p class="food-desc">Frenched chicken winglet served hot and spicy with sauce.</p>
+                            <p class="price-tag">₹240</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763977701/prons_it05sp.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Crispy Prawns Fry</p>
+                            <p class="food-desc">Fresh prawns marinated and fried to golden perfection.</p>
+                            <p class="price-tag">₹350</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://www.lifeberrys.com/img/article/chicken-65-recipe-1733194501-lb.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Chicken 65</p>
+                            <p class="food-desc">Spicy, deep-fried chicken dish tempered with curry leaves.</p>
+                            <p class="price-tag">₹220</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://claraplate.com/wp-content/uploads/2025/04/Grilled-Chicken-Skewers-2.webp" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Grilled Chicken Skewers</p>
+                            <p class="food-desc">Tender chicken pieces grilled on bamboo skewers.</p>
+                            <p class="price-tag">₹260</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763977854/fish_f7s8dt.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Fish Fry</p>
+                            <p class="food-desc">Fresh fish fillet coated in spices and shallow fried.</p>
+                            <p class="price-tag">₹290</p>
+                            <button class="aa btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionmenu')">Back To Menu</button></div>
+    </div>
+    <div id="sectionsoups">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1763981381/soup2_xrfnjx.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Tomato Soup</p>
+                            <p class="food-desc">Rich and creamy soup made with ripe red tomatoes.</p>
+                            <p class="price-tag">₹110</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/08/sweet-corn-soup-recipe.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Sweet Corn Soup</p>
+                            <p class="food-desc">Light and healthy soup with sweet corn kernels and veggies.</p>
+                            <p class="price-tag">₹120</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130149/a_fhyfmp.jpg" class="image" alt="No Image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Hot & Sour Soup</p>
+                            <p class="food-desc">Spicy and tangy soup with bamboo shoots and tofu.</p>
+                            <p class="price-tag">₹130</p>
+                            <button class="aa btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://www.jessicagavin.com/wp-content/uploads/2021/06/mushroom-soup-12-1024x1536.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Mushroom Soup</p>
+                            <p class="food-desc">Smooth and creamy soup made with fresh button mushrooms.</p>
+                            <p class="price-tag">₹140</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130242/b_ypzier.jpg" class="image" alt="No Image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Chicken Soup</p>
+                            <p class="food-desc">Clear wholesome broth with shredded chicken and herbs.</p>
+                            <p class="price-tag">₹150</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://herbivorecucina.com/wp-content/uploads/2021/01/Instant-Pot-Manchow-Soup-2.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Manchow Soup</p>
+                            <p class="food-desc">Indo-Chinese spicy soup topped with fried noodles.</p>
+                            <p class="price-tag">₹130</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionmenu')">Go To Home</button></div>
+    </div>
+    <div id="sectionsoftdrinks">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130283/c_hqgtsv.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Coca Cola</p>
+                            <p class="food-desc">The original refreshing cola taste served chilled.</p>
+                            <p class="price-tag">₹50</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130317/d_bvjwov.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Thumbs UP</p>
+                            <p class="food-desc">Strong and fizzy cola with a spicy kick.</p>
+                            <p class="price-tag">₹50</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130355/e_vtedcf.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Pepsi</p>
+                            <p class="food-desc">Sweet and bubbly cola drink for instant refreshment.</p>
+                            <p class="price-tag">₹50</p>
+                            <button class="aa btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130394/f_dw0kff.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">7 Up</p>
+                            <p class="food-desc">Crisp lemon-lime soda that is naturally refreshing.</p>
+                            <p class="price-tag">₹50</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764131304/u_sjtbpj.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Sprite</p>
+                            <p class="food-desc">Clear, lemon-lime sparkling beverage.</p>
+                            <p class="price-tag">₹50</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130431/g_boopom.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Fanta</p>
+                            <p class="food-desc">Bright and bubbly orange flavored carbonated drink.</p>
+                            <p class="price-tag">₹50</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionmenu')">Back To Menu</button></div>
+    </div>
+    <div id="sectionshakes">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://wallpapercave.com/wp/wp15474283.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Oreo Cheese Shake</p>
+                            <p class="food-desc">Creamy milk blended with crunchy Oreo cookies.</p>
+                            <p class="price-tag">₹160</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130482/h_pnysyo.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Chocolate Shake</p>
+                            <p class="food-desc">Rich chocolate syrup blended with cold milk.</p>
+                            <p class="price-tag">₹150</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130517/i_idesq3.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Strawberry Shake</p>
+                            <p class="food-desc">Fresh strawberries blended into a pink delight.</p>
+                            <p class="price-tag">₹140</p>
+                            <button class="aa btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130554/k_pg7xza.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Banana Milk Shake</p>
+                            <p class="food-desc">Healthy and filling shake made with ripe bananas.</p>
+                            <p class="price-tag">₹130</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130650/l_gvnxlz.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Vanilla & Dry Fruits</p>
+                            <p class="food-desc">Vanilla shake loaded with crushed cashews and almonds.</p>
+                            <p class="price-tag">₹180</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130679/m_yeolr1.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Cherry Vanilla</p>
+                            <p class="food-desc">Sweet cherries blended with classic vanilla ice cream.</p>
+                            <p class="price-tag">₹150</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionmenu')">Back To Menu</button></div>
+    </div>
+    <div id="sectiondesserts">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130719/n_ete5id.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p d-flex">Brownie Icecream</p>
+                            <p class="food-desc">Warm chocolate brownie served with vanilla ice cream.</p>
+                            <p class="price-tag">₹180</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130772/o_d4ouuv.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Chocolate Lava Cake</p>
+                            <p class="food-desc">Rich chocolate cake with a molten chocolate center.</p>
+                            <p class="price-tag">₹150</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130813/p_z0xk0x.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">ButterScotch Icecream</p>
+                            <p class="food-desc">Creamy ice cream with crunchy sweet praline bits.</p>
+                            <p class="price-tag">₹120</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130854/q_fo5ivg.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Apple Pie</p>
+                            <p class="food-desc">Classic pie filled with spiced apples and flaky crust.</p>
+                            <p class="price-tag">₹160</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130887/r_bhbdkd.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Pumpkin Pie</p>
+                            <p class="food-desc">Sweet dessert pie with a spiced pumpkin custard.</p>
+                            <p class="price-tag">₹160</p>
+                            <button class="btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card d-flex justify-content-start">
+                        <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764130931/s_smej5x.jpg" class="image" />
+                        <div class="bg-card-h">
+                            <p class="third-p">Pista Icecream</p>
+                            <p class="food-desc">Rich and creamy ice cream loaded with pistachio nuts.</p>
+                            <p class="price-tag">₹130</p>
+                            <button class="aa btn btn-outline-light" onclick="display('sectionop')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionmenu')">Back To Menu</button></div>
+    </div>
+
+
+    <div id="sectionfu">
+        <div class="follow-us-section pt-5 pb-5">
+            <div class="container text-center">
+                <h1 class="section-heading">Follow Us</h1>
+                <div class="d-flex flex-row justify-content-center">
+                    <div class="follow-us-icon-container">
+                        <i class="fab fa-twitter icon"></i>
+                    </div>
+                    <div class="follow-us-icon-container">
+                        <i class="fab fa-instagram icon"></i>
+                    </div>
+                    <div class="follow-us-icon-container">
+                        <i class="fab fa-facebook icon"></i>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <p>Address: 123 Foodie Street, Flavor Town</p>
+                    <p>Email: contact@slice-n-stack.com</p>
+                </div>
+                <button class="buttonback" onclick="display('sectionhome')">Go Home</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionrating">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="rating">Ratings</h1>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card1 d-flex justify-content-start">
+                        <div class="bg-card-r ">
+                            <div class="user-name">Aisha R.</div>
+                            <div class="stars">★★★★★</div>
+                            <div class="comment">Loved the pizza! Great taste and fast service.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card1 d-flex justify-content-start">
+                        <div class="bg-card-r">
+                            <div class="user-name">Rohit K.</div>
+                            <div class="stars">★★★★☆</div>
+                            <div class="comment">Good food but portions could be better.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card1 d-flex justify-content-start">
+                        <div class="bg-card-r">
+                            <div class="user-name">Sneha M.</div>
+                            <div class="stars">★★★★★</div>
+                            <div class="comment">Perfect for late-night cravings!</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card1 d-flex justify-content-start">
+                        <div class="bg-card-r">
+                            <div class="user-name">Vikram J.</div>
+                            <div class="stars">★★★☆☆</div>
+                            <div class="comment">Food was okay, toppings were not even.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card1 d-flex justify-content-start">
+                        <div class="bg-card-r">
+                            <div class="user-name">Arun P.</div>
+                            <div class="stars">★★☆☆☆</div>
+                            <div class="comment">Expected better. Crust was overcooked.</div>
+                        </div>
+
+
+
+                    </div>
+                </div>
+                <div class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
+                    <div class="bg-card1 d-flex justify-content-start">
+                        <div class="bg-card-r">
+                            <div class="user-name">Rakesh</div>
+                            <div class="stars">★★☆☆☆</div>
+                            <div class="comment">Can Be Better</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div><button class="buttonback" onclick="display('sectionhome')">Go To Home</button></div>
+    </div>
+
+    <div id="sectionmostly">
+        <div class="mostly-ordered-section pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 mb-4">
+                        <h1 class="menu-section-heading">Super Saver Combos</h1>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764238751/a_gl6ziu.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Burger Meal Box</p>
+                                <p class="food-desc">1 Classic Cheeseburger + Peri Peri Fries + Coke.</p>
+                                <p class="price-tag">₹249 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹299</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764238791/b_uvpxmv.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Pizza Solo Combo</p>
+                                <p class="food-desc">1 Medium Margherita Pizza + 1 Chilled Pepsi.</p>
+                                <p class="price-tag">₹229 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹249</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764238840/c_zirqhp.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Double Trouble</p>
+                                <p class="food-desc">2 Chicken Crispy Burgers + 2 Medium Cokes.</p>
+                                <p class="price-tag">₹399 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹450</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src=" https://res.cloudinary.com/dp5otmijk/image/upload/v1764238877/d_hf7djc.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Twin Pizza Feast</p>
+                                <p class="food-desc">1 Non-Veg Pizza + 1 Veg Pizza + Garlic Bread.</p>
+                                <p class="price-tag">₹599 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹699</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764238918/e_kmk2a1.jpg " class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Chinese Platter</p>
+                                <p class="food-desc">Veg Manchurian + Spring Rolls + Thumbs Up.</p>
+                                <p class="price-tag">₹299 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹330</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764238958/f_nkwqb7.jpg " class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Sweet Ending</p>
+                                <p class="food-desc">Choco Lava Cake + 1 Scoop Vanilla Ice Cream.</p>
+                                <p class="price-tag">₹199 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹220</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764239004/g_u2pkaq.jpg " class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Chicken Bucket</p>
+                                <p class="food-desc">6pc Crispy Fried Chicken + 2 Dips + Large Coke.</p>
+                                <p class="price-tag">₹499 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹599</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764239121/h_oag37q.jpg " class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Seafood Platter</p>
+                                <p class="food-desc">Fish Fry + Crispy Prawns + Tartar Sauce.</p>
+                                <p class="price-tag">₹550 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹640</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764239168/i_ju9rf6.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Veggie Feast</p>
+                                <p class="food-desc">1 Veggie Burger + 1 Farmhouse Pizza + Sprite.</p>
+                                <p class="price-tag">₹380 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹428</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src=" https://res.cloudinary.com/dp5otmijk/image/upload/v1764239208/j_tntymi.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Shake Duo</p>
+                                <p class="food-desc">1 Oreo Shake + 1 Strawberry Shake.</p>
+                                <p class="price-tag">₹280 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹300</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764239253/k_fhmcip.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Spicy Challenge</p>
+                                <p class="food-desc">Chicken Tandoori Pizza + Chicken Lollipop.</p>
+                                <p class="price-tag">₹499 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹569</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764239312/l_jcr560.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Starter Mix</p>
+                                <p class="food-desc">Paneer Tikka + Crispy Corn + Mint Chutney.</p>
+                                <p class="price-tag">₹320 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹360</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764239350/m_hy1yvq.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Mega Party Pack</p>
+                                <p class="food-desc">3 Burgers + 3 Fries + 1.5L Coke Bottle.</p>
+                                <p class="price-tag">₹899 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹999</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+                        <div class="bg-card d-flex justify-content-start">
+                            <img src="https://res.cloudinary.com/dp5otmijk/image/upload/v1764239395/n_pqxoyz.jpg" class="image" />
+                            <div class="bg-card-h">
+                                <p class="third-p d-flex">Lite Combo</p>
+                                <p class="food-desc">1 Tomato Soup + 1 Plate Spring Rolls.</p>
+                                <p class="price-tag">₹230 <span style="font-size: 12px; text-decoration: line-through; color: #ccc;">₹260</span></p>
+                                <button class="btn btn-outline-light" onclick="display('sectionopp')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 mt-3">
+                        <button class="buttonback" onclick="display('sectionhome')">Go To Home</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionop">
+        <div class="order-placed-section d-flex justify-content-center flex-column align-items-center">
+            <div class="order-card text-center p-5 shadow">
+                <div class="mb-4">
+                    <i class="fas fa-check-circle success-icon"></i>
+                </div>
+                <h1 class="order-heading">Order Placed!</h1>
+                <p class="order-desc">Thank you for choosing Slice n' Stack.</p>
+                <p class="order-sub-desc">Your delicious food will reach you in 30 mins.</p>
+                <div class="order-id-box mb-4">
+                    Order ID: <span class="id-number">#SNS-9284</span>
+                </div>
+                <button class="custom-button" onclick="display('sectionmenu')">Order More</button>
+                <br />
+                <button class="custom-outline-button1 mt-2" onclick="display('sectionhome')">Go Home</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionopp">
+        <div class="order-placed-section d-flex justify-content-center flex-column align-items-center">
+            <div class="order-card text-center p-5 shadow">
+                <div class="mb-4">
+                    <i class="fas fa-check-circle success-icon"></i>
+                </div>
+                <h1 class="order-heading">Order Placed!</h1>
+                <p class="order-desc">Thank you for choosing Slice n' Stack.</p>
+                <p class="order-sub-desc">Your delicious food will reach you in 30 mins.</p>
+                <div class="order-id-box mb-4">
+                    Order ID: <span class="id-number">#SNS-9284</span>
+                </div>
+                <button class="custom-button" onclick="display('sectionmostly')">Order More</button>
+                <br />
+                <button class="custom-outline-button1 mt-2" onclick="display('sectionhome')">Go Home</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"></script>
+</body>
+
+</html>
